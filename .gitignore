@@ -1,0 +1,11 @@
+# Keep real data out of a public repo
+input/
+output/
+*.csv
+*.xlsx
+!examples/**
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
